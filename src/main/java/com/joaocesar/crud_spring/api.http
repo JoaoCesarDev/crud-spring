@@ -1,0 +1,42 @@
+GET http://localhost:8080/api/cursos
+Content-Type: application/json
+
+####
+
+POST http://localhost:8080/api/cursos
+Content-Type: application/json
+
+{
+    "nome": "Angular",
+    "categoria": "Front",
+    "aulas": [
+        {
+           "nome": "Introdução ao Java",
+            "enderecoUrl": "watch?v=123456"
+        },
+        {
+            "nome": "Orientação a Objetos",
+            "enderecoUrl": "watch?v=654321"
+        }
+    ]
+}
+
+####
+
+PUT http://localhost:8080/api/cursos/-1
+Content-Type: application/json
+
+{
+    "nome": "Python Avançado",
+    "categoria": "Front-End",
+    "aulas": [
+        {
+            "nome": "Componentes Avançados",
+            "enderecoUrl": "watch?v=789012"
+        },
+         {
+            "nome": "Classes Avançadas",
+            "enderecoUrl": "watch?v=789012"
+        }
+    ]
+}
